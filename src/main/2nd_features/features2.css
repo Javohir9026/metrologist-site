@@ -1,0 +1,21 @@
+.feature2 {
+  margin: 100px 100px;
+  .feature-bg {
+    padding: 50px;
+    background-color: var(--bg-gray);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .card {
+      gap: 50px;
+      img {
+        width: 80px;
+      }
+      .feature-text {
+        p {
+          color: var(--secondary-color);
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+*{
+  font-family: "Monrope", sans-serif;
+}
+
+.container {
+  padding: 0 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+:root{
+  --primary-color: #673A44;
+  --secondary-color: #575757;
+  --bg-gray:#F2F2F2;
+}

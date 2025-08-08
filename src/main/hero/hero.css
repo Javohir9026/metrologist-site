@@ -1,0 +1,123 @@
+.hero {
+  margin-top: 100px;
+  margin: 0 100px;
+  .hero-container {
+    margin-top: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 300px;
+    .hero-text {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      h2 {
+        width: 430px;
+        height: 70px;
+        font-weight: 400;
+        font-size: 60px;
+        line-height: 70px;
+        letter-spacing: 0%;
+      }
+      p {
+        width: 422px;
+        height: 88px;
+
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 24px;
+        line-height: 40px;
+        letter-spacing: 0%;
+      }
+      button {
+        width: 420px;
+        height: 60px;
+        background-color: var(--primary-color);
+        color: white;
+        font-weight: 600;
+        border-radius: 10px;
+        border: none;
+        font-size: 18px;
+        &:hover {
+          background-color: #4e2b32;
+          cursor: pointer;
+        }
+      }
+    }
+    .hero-img {
+      img {
+        width: 500px;
+        cursor: pointer;
+      }
+    }
+  }
+  .hero-card-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 50px;
+    .card {
+      width: 700px;
+      display: flex;
+      flex-direction: column;
+
+      gap: 30px;
+      width: 697;
+      height: 263;
+      border-radius: 25px;
+
+      box-shadow: 0px 0px 50px 0px #f2f2f2;
+      padding: 20px;
+
+      .card-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        h2 {
+          font-size: 27px;
+        }
+        img {
+          width: 40px;
+        }
+      }
+      p {
+        width: 421px;
+        color: var(--secondary-color);
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 20px;
+        line-height: 26px;
+        letter-spacing: 0%;
+      }
+    }
+  }
+}
+
+.hero2 {
+  margin: 100px 100px;
+  .hero2-bg {
+    background-color: var(--bg-gray);
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+  }
+  .hero2-image {
+    img {
+      width: 500px;
+      cursor: pointer;
+    }
+  }
+  .hero2-texts {
+    h2 {
+      width: 600px;
+      font-size: 45px;
+    }
+    p{
+      width: 500px;
+      color: var(--secondary-color);
+    }
+  }
+}

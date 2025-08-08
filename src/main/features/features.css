@@ -1,0 +1,40 @@
+.feature-container {
+    margin: 100px 100px;
+}
+
+.features {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto; 
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px 40px;
+    box-sizing: border-box;
+    padding: 0 20px; 
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.text h3 {
+    margin: 0 0 8px 0;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.text p {
+    margin: 0;
+    font-size: 16px;
+    color: var(--secondary-color);
+    line-height: 1.4;
+}
+
